@@ -12,9 +12,3 @@ Nas páginas a seguir, serão descritos ambos os módulos, em termos de requisit
 [Módulo extrator](https://github.com/renanrms/labinfo/wiki/M%C3%B3dulo-extrator)
 
 [Módulo central](https://github.com/renanrms/labinfo/wiki/M%C3%B3dulo-central)
-
-### Contato
-
-E-mail do LIpE: lipe@poli.ufrj.br
-
-E-mail do desenvolvedor: renanpassos@poli.ufrj.br
