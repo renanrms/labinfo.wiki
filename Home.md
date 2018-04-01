@@ -7,4 +7,7 @@ O projeto é dividido em duas partes que precisam se encaixar:
 
 Este software se destina, a princípio, para sistemas Linux, devendo funcionar em diferentes distribuições.
 
-A seguir, serão descritos ambos os módulos, inclusive para guiar a implementação...
+Nas páginas a seguir, serão descritos ambos os módulos, em termos de requisitos e funcionamento:
+
+[Módulo extrator](https://github.com/renanrms/labinfo/wiki/M%C3%B3dulo-extrator)
+[Módulo central](https://github.com/renanrms/labinfo/wiki/M%C3%B3dulo-central)
