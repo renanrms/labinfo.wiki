@@ -46,7 +46,10 @@ Para coseguir isto, faremos o programa em Python e quando for preciso lidar com 
 		* Modelo
 		* Tamanho (GB)
 		* Porta (SATA, PATA/IDE)
-		* Status SMART (Parâmetros a definir)
+		* Velocidade nominal de transferência de dados (MB/s)
+		* Velocidade medida de leitura e escrita (?) (SATA, PATA/IDE)
+		* Status SMART e resultados de testes (a definir)
+			* Podemos usar o smartctl que obtém os parâmetros e também realiza testes
 	* Driver de CD/DVD (para cada driver)
 		* Modelo
 		* Capacidades (leitura/escrita CD, leitura/escrita DVD)
